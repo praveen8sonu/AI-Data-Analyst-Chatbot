@@ -1,0 +1,11 @@
+
+OrderID,OrderDate,Product,Category,Quantity,Price,Region
+OrderID,OrderDate,Product,Category,Quantity,Price,Region
+101,2026-12-01,Laptop,Electronics,2,45000,Hyderabad
+102,2026-12-03,Mobile,Electronics,3,15000,Guntur
+103,2026-12-05,Headphones,Accessories,5,2000,Vijayawada
+104,2026-12-08,Tablet,Electronics,2,20000,Hyderabad
+105,2026-12-10,Mouse,Accessories,10,500,Guntur
+106,2026-12-12,Keyboard,Accessories,4,1500,Vijayawada
+107,2026-12-15,Laptop,Electronics,1,45000,Guntur
+108,2026-12-17,Mobile,Electronics,2,15000,Hyderabad
